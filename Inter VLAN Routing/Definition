@@ -1,0 +1,9 @@
+Inter VLAN Routing is used so that different VLAN can communicate within themselves and send the data .It works on L3 switches and even on the Router.
+It is a layer 3 protocol.
+
+There are two Inter VLAN Routing:
+Switch Virtual Interface : In this the switch is configured as a router and the VLAN are given as seprate interfaces and then it can be used to 
+communicate between two VLAN
+
+Router on stick : In this router interface are being divided into two VLAN and then this VLAN are made to communicate with each other.
+Each subinterface is assigned to a different VLAN using 802.1Q encapsulation.
